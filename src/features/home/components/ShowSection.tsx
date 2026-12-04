@@ -69,7 +69,7 @@ export default function ShowSection({ shows }: ShowSectionProps) {
                 >
                   {isExpanded
                     ? t('showLessGames')
-                    : t('showMoreCount', { count: show.games.length - limit })}
+                    : t('showMoreGames')}
                   <ChevronDown
                     aria-hidden
                     className={`h-4 w-4 transition-transform duration-200 motion-reduce:transition-none ${

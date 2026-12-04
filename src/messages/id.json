@@ -27,7 +27,7 @@
   },
   "Home": {
     "showLessGames": "Tampilkan lebih sedikit",
-    "showMoreCount": "Tampilkan {count} lagi",
+    "showMoreGames": "Tampilkan lebih banyak",
     "gamesCount": "{count} game",
     "badgePopular": "Populer",
     "badgeNew": "Baru",
