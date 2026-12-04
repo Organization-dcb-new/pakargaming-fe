@@ -27,7 +27,7 @@
   },
   "Home": {
     "showLessGames": "Show less",
-    "showMoreCount": "Show {count} more",
+    "showMoreGames": "Show more",
     "gamesCount": "{count, plural, =1 {# game} other {# games}}",
     "badgePopular": "Popular",
     "badgeNew": "New",
